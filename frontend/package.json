@@ -1,0 +1,16 @@
+{
+  "name": "live-assist-ai-workstation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/App.jsx --bundle --minify --outfile=public/app.js --legal-comments=eof"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "scheduler": "0.28.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

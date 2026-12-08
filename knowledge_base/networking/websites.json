@@ -1,0 +1,39 @@
+{
+  "id": "web",
+  "topic": "Website access",
+  "question": "Can another device on the same Wi-Fi open websites?",
+  "steps": [
+    "Ask the caller to connect a phone to the same Wi-Fi and open the same website.",
+    "Have them switch mobile data off for this check, then restore it."
+  ],
+  "keywords": [
+    "Wi-Fi",
+    "websites",
+    "browser",
+    "internet",
+    "laptop",
+    "phone"
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Support · Wi-Fi connections",
+      "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows"
+    }
+  ],
+  "variants": {
+    "device": {
+      "question": "Can the laptop open the same website in a different browser?",
+      "steps": [
+        "Ask the caller to try the same address in another browser on the laptop.",
+        "If it opens, record which browser was affected and the error it showed."
+      ]
+    },
+    "network": {
+      "question": "Can either device open a different website on this Wi-Fi?",
+      "steps": [
+        "Try a second site on both devices.",
+        "If both sites fail on both devices, ask about the router’s Internet light and record its status."
+      ]
+    }
+  }
+}

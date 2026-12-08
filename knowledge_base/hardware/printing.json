@@ -1,0 +1,39 @@
+{
+  "id": "printer",
+  "topic": "Printer connection",
+  "question": "What status does Windows show for the printer?",
+  "steps": [
+    "Open Printers & scanners in Windows Settings and choose the intended printer.",
+    "Ask the caller to read the printer status and any message on its display."
+  ],
+  "keywords": [
+    "printer",
+    "printing",
+    "queue",
+    "offline",
+    "USB",
+    "Wi-Fi"
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Support · Printer connections",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/printer/fix-printer-connection-and-printing-problems-in-windows"
+    }
+  ],
+  "variants": {
+    "offline": {
+      "question": "Is the printer powered on and connected by Wi-Fi or USB?",
+      "steps": [
+        "For USB, check that both cable ends are seated.",
+        "For Wi-Fi, compare the network name on the printer and the computer."
+      ]
+    },
+    "queue": {
+      "question": "What status appears beside the oldest job in the print queue?",
+      "steps": [
+        "Open the print queue for that printer and inspect the first job.",
+        "Record the job status and the printer display message before changing the queue."
+      ]
+    }
+  }
+}

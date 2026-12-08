@@ -1,0 +1,39 @@
+{
+  "id": "monitor",
+  "topic": "External display",
+  "question": "Does the external monitor show its own menu or a “No signal” message?",
+  "steps": [
+    "Check whether the monitor is powered on and its own menu appears.",
+    "Ask which input the monitor shows and which port the cable uses."
+  ],
+  "keywords": [
+    "monitor",
+    "display",
+    "HDMI",
+    "USB-C",
+    "cable",
+    "signal"
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Support · External monitors",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows"
+    }
+  ],
+  "variants": {
+    "signal": {
+      "question": "Does the monitor’s selected input match the cable from the laptop?",
+      "steps": [
+        "Compare the selected input with the cable’s port label, such as HDMI 1.",
+        "Check both ends of the display cable and inspect the Windows projection mode with Windows + P."
+      ]
+    },
+    "power": {
+      "question": "Is the monitor’s power light on?",
+      "steps": [
+        "Ask the caller to check the monitor’s power button and power cable.",
+        "If the monitor’s menu still cannot open, record whether the power light is on before escalating."
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+LiveAssist offline speech runtime for Windows x86-64
+
+Vosk 0.3.45 and its support DLLs
+https://pypi.org/project/vosk/0.3.45/
+https://github.com/alphacep/vosk-api
+Publisher: Alpha Cephei Inc. Vosk is distributed under Apache License 2.0.
+The native folder contains the unmodified DLLs from the Windows x86-64 wheel.
+Bundled GCC runtime and winpthreads license texts are in the licenses folder.
+
+Vosk small US English speech model 0.15
+https://alphacephei.com/vosk/models
+https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
+Publisher: Alpha Cephei. The model is listed under Apache License 2.0.
+
+PortAudio
+https://portaudio.com/
+https://pypi.org/project/sounddevice/0.5.2/
+The unmodified 64-bit PortAudio DLL comes from the sounddevice 0.5.2 Windows
+wheel. The licenses folder contains the PortAudio binary distribution notice
+and the sounddevice package license.

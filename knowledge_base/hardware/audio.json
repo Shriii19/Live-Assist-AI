@@ -1,0 +1,39 @@
+{
+  "id": "audio",
+  "topic": "Audio output",
+  "question": "Can you hear sound in another app on the same device?",
+  "steps": [
+    "Play a familiar sound in a second app at a comfortable volume.",
+    "Ask which speakers or headphones the caller expects to hear."
+  ],
+  "keywords": [
+    "audio",
+    "sound",
+    "speakers",
+    "headphones",
+    "volume",
+    "app"
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Support · Sound and audio",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/audio/fix-sound-or-audio-problems-in-windows"
+    }
+  ],
+  "variants": {
+    "app": {
+      "question": "Is the affected app muted in the Windows volume mixer?",
+      "steps": [
+        "Open Settings, then System and Sound. Inspect the volume mixer while the app plays audio.",
+        "Compare the volume and output selected for that app with the working app."
+      ]
+    },
+    "system": {
+      "question": "Which output device is selected in Windows Sound settings?",
+      "steps": [
+        "Open System and Sound in Settings and inspect the selected output.",
+        "Confirm the intended speakers or headphones are connected, then play the test sound."
+      ]
+    }
+  }
+}

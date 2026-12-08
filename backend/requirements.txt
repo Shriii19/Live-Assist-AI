@@ -1,0 +1,2 @@
+# The local server, SQLite database and speech worker use Python's standard library.
+# Vosk, PortAudio and the English speech model are bundled with the worker.

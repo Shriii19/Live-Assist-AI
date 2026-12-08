@@ -1,0 +1,37 @@
+{
+  "id": "wifi",
+  "topic": "Wi-Fi connection",
+  "question": "Can you see your usual network in the Windows Wi-Fi list?",
+  "steps": [
+    "Open the network menu in the taskbar and check whether Wi-Fi is on.",
+    "Check the airplane mode indicator and look for the expected network name."
+  ],
+  "keywords": [
+    "Wi-Fi",
+    "network",
+    "laptop",
+    "airplane mode"
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Support · Wi-Fi connections",
+      "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/fix-wi-fi-connection-issues-in-windows"
+    }
+  ],
+  "variants": {
+    "visible": {
+      "question": "What message appears when you select your usual network?",
+      "steps": [
+        "Ask the caller to read the message shown by Windows.",
+        "If credentials are requested, the caller should enter them privately."
+      ]
+    },
+    "missing": {
+      "question": "Does another device show the expected Wi-Fi network?",
+      "steps": [
+        "Compare the available networks on a nearby device.",
+        "Record whether the network name is missing from both devices."
+      ]
+    }
+  }
+}
