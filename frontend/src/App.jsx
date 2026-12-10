@@ -227,7 +227,7 @@ function App() {
       {!dialog && errorBanner}
       {page === 'call' && previousDraft && <div className="notice" role="status">
         <span>The previous call ended with an unsent reply: {previousDraft}</span>
-        <button className="text-button" onClick={() => setDraft('')}>Dismiss</button></div>}
+        <button className="text-button" onClick={() => setReplyDraft({ callId: live.call_id, text: '' })}>Dismiss</button></div>}
       {page !== 'call' && active && <div className="recordings" role="status"><strong><Icon name="wave" size={15}/> {live.mode === 'microphone' ? 'Microphone listening' : 'Call audio active'}</strong>
         <div className="button-row"><button className="btn light" onClick={() => navigate('call')}>Return to call</button>
         <button className="btn ink" disabled={working || live.mode === 'stopping'} onClick={() => run('/api/stop', {})}><Icon name="stop" size={15}/>Stop audio</button></div></div>}
